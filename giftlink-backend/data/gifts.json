@@ -1,0 +1,146 @@
+[
+  {
+    "id": "1",
+    "name": "Wooden Coffee Table",
+    "category": "Furniture",
+    "condition": "Good",
+    "age_years": 2,
+    "description": "Solid oak coffee table with minor scratches, great for a living room.",
+    "image": "/images/coffee-table.jpg"
+  },
+  {
+    "id": "2",
+    "name": "Ergonomic Office Chair",
+    "category": "Furniture",
+    "condition": "Like New",
+    "age_years": 1,
+    "description": "Mesh back office chair with adjustable height and lumbar support.",
+    "image": "/images/office-chair.jpg"
+  },
+  {
+    "id": "3",
+    "name": "Bookshelf 4-Tier",
+    "category": "Furniture",
+    "condition": "Good",
+    "age_years": 3,
+    "description": "Sturdy 4-tier wooden bookshelf suitable for books, plants, or decor.",
+    "image": "/images/bookshelf.jpg"
+  },
+  {
+    "id": "4",
+    "name": "Dining Chairs Set of 2",
+    "category": "Furniture",
+    "condition": "Fair",
+    "age_years": 4,
+    "description": "Two cushioned dining chairs with dark fabric seats.",
+    "image": "/images/dining-chairs.jpg"
+  },
+  {
+    "id": "5",
+    "name": "Electric Kettle",
+    "category": "Appliances",
+    "condition": "Like New",
+    "age_years": 1,
+    "description": "1.7L stainless steel electric kettle with auto shut-off.",
+    "image": "/images/kettle.jpg"
+  },
+  {
+    "id": "6",
+    "name": "Countertop Microwave",
+    "category": "Appliances",
+    "condition": "Good",
+    "age_years": 2,
+    "description": "Compact 800W microwave oven in clean working condition.",
+    "image": "/images/microwave.jpg"
+  },
+  {
+    "id": "7",
+    "name": "Tabletop Blender",
+    "category": "Appliances",
+    "condition": "Good",
+    "age_years": 2,
+    "description": "Glass jar blender for smoothies, soups, and sauces.",
+    "image": "/images/blender.jpg"
+  },
+  {
+    "id": "8",
+    "name": "Steam Iron",
+    "category": "Appliances",
+    "condition": "New",
+    "age_years": 0,
+    "description": "Unused ceramic soleplate steam iron with spray mist.",
+    "image": "/images/iron.jpg"
+  },
+  {
+    "id": "9",
+    "name": "Desk LED Lamp",
+    "category": "Electronics",
+    "condition": "Like New",
+    "age_years": 1,
+    "description": "Dimmable LED study lamp with warm and cool light modes.",
+    "image": "/images/desk-lamp.jpg"
+  },
+  {
+    "id": "10",
+    "name": "Bluetooth Speaker",
+    "category": "Electronics",
+    "condition": "Good",
+    "age_years": 2,
+    "description": "Portable wireless speaker with clear sound and USB charging.",
+    "image": "/images/speaker.jpg"
+  },
+  {
+    "id": "11",
+    "name": "Universal Remote & Cables Box",
+    "category": "Electronics",
+    "condition": "Fair",
+    "age_years": 3,
+    "description": "Assorted HDMI cables, chargers, and media remote.",
+    "image": "/images/cables-box.jpg"
+  },
+  {
+    "id": "12",
+    "name": "Classic Fiction Hardcovers (Set of 5)",
+    "category": "Books",
+    "condition": "Good",
+    "age_years": 4,
+    "description": "Five classic novels in hardcover format, clean pages.",
+    "image": "/images/books-set.jpg"
+  },
+  {
+    "id": "13",
+    "name": "Children Picture Books Bundle",
+    "category": "Books",
+    "condition": "Like New",
+    "age_years": 1,
+    "description": "Illustrated storybooks for young readers.",
+    "image": "/images/kids-books.jpg"
+  },
+  {
+    "id": "14",
+    "name": "Winter Wool Blanket",
+    "category": "Home Goods",
+    "condition": "Like New",
+    "age_years": 1,
+    "description": "Warm queen-size blanket, freshly washed and folded.",
+    "image": "/images/blanket.jpg"
+  },
+  {
+    "id": "15",
+    "name": "Ceramic Planter Pots (Set of 3)",
+    "category": "Home Goods",
+    "condition": "Good",
+    "age_years": 2,
+    "description": "Three glazed ceramic pots with drainage holes for indoor plants.",
+    "image": "/images/planters.jpg"
+  },
+  {
+    "id": "16",
+    "name": "Stainless Steel Storage Containers",
+    "category": "Kitchen",
+    "condition": "New",
+    "age_years": 0,
+    "description": "Set of airtight food storage containers.",
+    "image": "/images/containers.jpg"
+  }
+]
