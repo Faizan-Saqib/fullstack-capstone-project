@@ -1,0 +1,34 @@
+name: CI/CD Pipeline
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Verify JSON data has 16 items
+        run: |
+          node -e "const fs = require('fs'); const gifts = JSON.parse(fs.readFileSync('giftlink-backend/data/gifts.json', 'utf8')); console.log('Total gifts loaded:', gifts.length); if (gifts.length !== 16) process.exit(1);"
+
+      - name: Syntax check backend and sentiment files
+        run: |
+          node --check giftlink-backend/models/db.js
+          node --check giftlink-backend/routes/giftRoutes.js
+          node --check giftlink-backend/routes/searchRoutes.js
+          node --check giftlink-backend/routes/authRoutes.js
+          node --check giftlink-backend/app.js
+          node --check sentiment/index.js
